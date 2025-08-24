@@ -1,0 +1,9 @@
+{
+  "name": "TERMA",
+  "symbol": "TRM",
+  "decimals": 9,
+  "totalSupply": 1000000000,
+  "mintAddress": "Gvh4vFgrUf4piqcvZDDgBvvYeSLoiw6Pz4c4tjfCcmjK",
+  "creatorAddress": "ERfTmpGKkxra9z1KnZVTAAW4rS41MxEaYxxmVUkH3n9u",
+  "creatorTokenAccount": "9PqcbTQVcQ4PsFMHDBegsaytD1teWBr9uAuUdUQCfVkS"
+}

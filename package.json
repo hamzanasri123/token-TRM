@@ -1,0 +1,29 @@
+{
+  "name": "solana-token-project",
+  "version": "1.0.0",
+  "description": "Solana token creation and management project",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "create-wallet": "ts-node src/create-wallet.ts",
+    "create-token": "ts-node src/create-token.ts",
+    "request-airdrop": "ts-node src/request-airdrop.ts",
+    "test-connection": "ts-node src/test-connection.ts",
+    "test-token": "ts-node src/test-token.ts",
+    "secure-transfer": "ts-node src/secureTransfer.ts",
+    "implement-security": "ts-node src/implement-security.ts",
+    "whitelist-manager": "ts-node src/whitelistManager.ts"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@solana/spl-token": "^0.4.0",
+    "@solana/web3.js": "^1.91.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.12.7",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.4.5"
+  }
+}
